@@ -1,0 +1,53 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Geologistick-Clone",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 8080
+    },
+    {
+      "name": "Geologistick-Clone (Preview)",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "preview"],
+      "port": 4173
+    },
+    {
+      "name": "Geologic",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\Geologic", "run", "dev", "--", "--port", "8081"],
+      "port": 8081
+    },
+    {
+      "name": "retail-vision",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\retail-vision", "run", "dev", "--", "--port", "8082"],
+      "port": 8082
+    },
+    {
+      "name": "turnosprov2",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\turnosprov2", "run", "dev", "--", "--port", "8083"],
+      "port": 8083
+    },
+    {
+      "name": "atheria",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\atheria", "run", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "retail-flow",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\retail-flow", "run", "dev"],
+      "port": 3001
+    },
+    {
+      "name": "swift-fit-planner",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:\\Users\\Usuario\\source\\repos\\alfredocbb-hash\\swift-fit-planner", "run", "dev"],
+      "port": 3002
+    }
+  ]
+}
